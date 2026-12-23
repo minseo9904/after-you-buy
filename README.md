@@ -1,6 +1,6 @@
-# The Work That Comes With It
+# After You Buy
 
-**사면 생기는 일** — See the maintenance before you buy.
+**사면 생기는 일** — 가전 관리 일, 사기 전에 미리 보기.
 
 ## 소개
 
